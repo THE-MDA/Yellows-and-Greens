@@ -1,0 +1,92 @@
+[
+  {
+    "input": {
+      "RevolvingUtilizationOfUnsecuredLines": 1.002657114,
+      "age": 81.0,
+      "NumberOfTime30-59DaysPastDueNotWorse": 7.0,
+      "DebtRatio": 0.400659934,
+      "MonthlyIncome": 10000.0,
+      "NumberOfOpenCreditLinesAndLoans": 14.0,
+      "NumberOfTimes90DaysLate": 1.0,
+      "NumberRealEstateLoansOrLines": 3.0,
+      "NumberOfTime60-89DaysPastDueNotWorse": 1.0,
+      "NumberOfDependents": 0.0
+    },
+    "true_class": 0,
+    "expected_class": 1,
+    "probability": 0.9979119079438289,
+    "requires_review": true
+  },
+  {
+    "input": {
+      "RevolvingUtilizationOfUnsecuredLines": 0.0,
+      "age": 53.0,
+      "NumberOfTime30-59DaysPastDueNotWorse": 0.0,
+      "DebtRatio": 0.803005592,
+      "MonthlyIncome": 8583.0,
+      "NumberOfOpenCreditLinesAndLoans": 12.0,
+      "NumberOfTimes90DaysLate": 0.0,
+      "NumberRealEstateLoansOrLines": 2.0,
+      "NumberOfTime60-89DaysPastDueNotWorse": 0.0,
+      "NumberOfDependents": 1.0
+    },
+    "true_class": 1,
+    "expected_class": 0,
+    "probability": 0.1849176023584783,
+    "requires_review": false
+  },
+  {
+    "input": {
+      "RevolvingUtilizationOfUnsecuredLines": 1.349255721,
+      "age": 47.0,
+      "NumberOfTime30-59DaysPastDueNotWorse": 1.0,
+      "DebtRatio": 0.296616271,
+      "MonthlyIncome": 2777.0,
+      "NumberOfOpenCreditLinesAndLoans": 2.0,
+      "NumberOfTimes90DaysLate": 6.0,
+      "NumberRealEstateLoansOrLines": 0.0,
+      "NumberOfTime60-89DaysPastDueNotWorse": 1.0,
+      "NumberOfDependents": 2.0
+    },
+    "true_class": 1,
+    "expected_class": 1,
+    "probability": 0.9997048942814484,
+    "requires_review": true
+  },
+  {
+    "input": {
+      "RevolvingUtilizationOfUnsecuredLines": 0.050193736,
+      "age": 45.0,
+      "NumberOfTime30-59DaysPastDueNotWorse": 0.0,
+      "DebtRatio": 1.049507072,
+      "MonthlyIncome": 4665.0,
+      "NumberOfOpenCreditLinesAndLoans": 14.0,
+      "NumberOfTimes90DaysLate": 0.0,
+      "NumberRealEstateLoansOrLines": 6.0,
+      "NumberOfTime60-89DaysPastDueNotWorse": 0.0,
+      "NumberOfDependents": 2.0
+    },
+    "true_class": 0,
+    "expected_class": 0,
+    "probability": 0.39564103176763876,
+    "requires_review": false
+  },
+  {
+    "input": {
+      "RevolvingUtilizationOfUnsecuredLines": 0.027961717,
+      "age": 78.0,
+      "NumberOfTime30-59DaysPastDueNotWorse": 0.0,
+      "DebtRatio": 38.0,
+      "MonthlyIncome": null,
+      "NumberOfOpenCreditLinesAndLoans": 5.0,
+      "NumberOfTimes90DaysLate": 0.0,
+      "NumberRealEstateLoansOrLines": 0.0,
+      "NumberOfTime60-89DaysPastDueNotWorse": 0.0,
+      "NumberOfDependents": 0.0
+    },
+    "true_class": 0,
+    "expected_class": 0,
+    "probability": 0.0962507049254489,
+    "requires_review": false
+  }
+]

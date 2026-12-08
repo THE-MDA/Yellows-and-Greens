@@ -1,0 +1,80 @@
+{
+  "model_version": "1.1.0",
+  "trained_at": "2026-12-08T19:03:13.232215+00:00",
+  "task": "Вероятность серьёзной просрочки 90+ дней за 2 года",
+  "model": "LogisticRegression(C=0.1, class_weight=balanced)",
+  "input_features": [
+    "RevolvingUtilizationOfUnsecuredLines",
+    "age",
+    "NumberOfTime30-59DaysPastDueNotWorse",
+    "DebtRatio",
+    "MonthlyIncome",
+    "NumberOfOpenCreditLinesAndLoans",
+    "NumberOfTimes90DaysLate",
+    "NumberRealEstateLoansOrLines",
+    "NumberOfTime60-89DaysPastDueNotWorse",
+    "NumberOfDependents"
+  ],
+  "model_features": [
+    "RevolvingUtilizationOfUnsecuredLines",
+    "age",
+    "NumberOfTime30-59DaysPastDueNotWorse",
+    "DebtRatio",
+    "MonthlyIncome",
+    "NumberOfOpenCreditLinesAndLoans",
+    "NumberOfTimes90DaysLate",
+    "NumberRealEstateLoansOrLines",
+    "NumberOfTime60-89DaysPastDueNotWorse",
+    "NumberOfDependents",
+    "late_code_flag",
+    "income_missing",
+    "dependents_missing"
+  ],
+  "class_names": [
+    "надёжный",
+    "риск просрочки"
+  ],
+  "threshold": 0.71,
+  "threshold_rule": "минимальный порог, при котором на проверку идёт не более 10% заявок (val)",
+  "data": {
+    "name": "Give Me Some Credit (cs-training.csv)",
+    "sha256": "1bd46da486a5708c58c7b01a034fae2a13b327f6f7b62ea7ba4fe3b5824b24ac",
+    "rows_raw": 150000,
+    "rows_after_dedup": 149391,
+    "duplicates_removed": 609,
+    "positive_rate": 0.06699868131279663,
+    "train_size": 104573,
+    "validation_size": 22409,
+    "test_size": 22409,
+    "seed": 42,
+    "split": "stratified 70/15/15"
+  },
+  "metrics": {
+    "validation": {
+      "pr_auc": 0.3900490681576201,
+      "roc_auc": 0.8623266743973071,
+      "precision": 0.3726027397260274,
+      "recall": 0.5432756324900133,
+      "review_share": 0.09772859119103931
+    },
+    "test": {
+      "pr_auc": 0.393558042582335,
+      "roc_auc": 0.8579795250331805,
+      "precision": 0.3747645951035782,
+      "recall": 0.5303131245836109,
+      "review_share": 0.09478334597706278
+    },
+    "baseline_rule_validation": {
+      "precision": 0.21923743500866552,
+      "recall": 0.6737683089214381,
+      "review_share": 0.20598866526841894
+    }
+  },
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.2.5",
+    "pandas": "2.2.3",
+    "joblib": "1.6.0"
+  },
+  "model_sha256": "d2cb3dfdf15bcd4e78e020186fec278fd017f0d86dfe1ba33f1688714aa51f21"
+}
